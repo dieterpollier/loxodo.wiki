@@ -1,0 +1,1 @@
+Loxodonta is a basic php-framework for small and medium projects. It's based on the principle that each project is unique, and each developer has it's own preferences. It offers a way to develop a Restful application easily.
